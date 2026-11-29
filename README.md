@@ -4,63 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Parneet Tyagi — Developer Portfolio</title>
-<style>
-* { box-sizing: border-box; margin: 0; padding: 0; }
-body {
-font-family: Arial, sans-serif; color: #2c2c2c;
-line-height: 1.75; max-width: 860px;
-margin: 48px auto; padding: 0 24px;
-}
-header {
-border-bottom: 4px solid #1F4E79;
-padding-bottom: 20px; margin-bottom: 36px;
-}
-h1 { color: #1F4E79; font-size: 2rem; margin-bottom: 6px; }
-h2 {
-color: #2E75B6; font-size: 1.15rem; font-weight: bold;
-margin: 32px 0 14px; padding-left: 12px;
-border-left: 5px solid #2E75B6;
-}
-.badge {
-display: inline-block; background: #1F4E79; color: #fff;
-padding: 4px 14px; border-radius: 16px;
-font-size: 0.82rem; margin: 4px 4px 4px 0;
-}
-.card {
-border: 1px solid #d0d8e4; border-radius: 8px;
-padding: 20px 22px; margin: 12px 0; background: #f7faff;
-}
-.card h3 { color: #1F4E79; margin-bottom: 8px; }
-.card p { margin-bottom: 6px; }
-table {
-width: 100%; border-collapse: collapse; margin: 14px 0;
-}
-th {
-background: #1F4E79; color: #fff;
-padding: 8px 12px; text-align: left; font-size: 0.9rem;
-}
-td { padding: 8px 12px; border-bottom: 1px solid #e0e8f0; font-size: 0.9rem; }
-tr:nth-child(even) td { background: #f0f5fb; }
-a { color: #2E75B6; text-decoration: none; }
-a:hover { text-decoration: underline; }
-footer {
-margin-top: 48px; padding-top: 18px;
-border-top: 1px solid #d0d8e4;
-text-align: center; font-size: 0.82rem; color: #888;
-}
-</style>
 </head>
 <body>
 <header>
 <h1>Hi, I am Parneet Tyagi</h1>
 <p>B.Tech CSE (AI &amp; ML) Student • Roll No: 2601730105 • K.R. Mangalam University, Gurugram • Batch 2024–28</p>
-<p style="margin-top:12px">
-<span class="badge">Python</span>
-<span class="badge">Linux</span>
-<span class="badge">Git &amp; GitHub</span>
-<span class="badge">Shell Scripting</span>
-<span class="badge">REST APIs</span>
-<span class="badge">Markdown</span>
+<p>
+<span>Python</span>
+<span>Linux</span>
+<span>Git &amp; GitHub</span>
+<span>Shell Scripting</span>
+<span>REST APIs</span>
+<span>Markdown</span>
 </p>
 </header>
 <h2>About Me</h2>
@@ -68,7 +23,7 @@ text-align: center; font-size: 0.82rem; color: #888;
 I am a B.Tech Computer Science and Engineering (AI &amp; ML) student at K.R. Mangalam University (Roll No. 2601730105) working across macOS and Linux environments. I am focused on Python scripting, automation workflows, and applied artificial intelligence. My goal is to build practical, reliable AI-enabled software systems from foundational engineering principles.
 </p>
 <h2>Featured Projects</h2>
-<div class="card">
+<div>
 <h3>CSE103 Lab — GitHub Collaboration &amp; API Interaction</h3>
 <p>
 K.R. Mangalam University | CSE103 Lab Manual
@@ -83,7 +38,7 @@ View Repository on GitHub →
 </a>
 </p>
 </div>
-<div class="card">
+<div>
 <h3>Developer Portfolio Index</h3>
 <p>
 A centralised index of all my repositories, a 6-semester learning roadmap,
@@ -128,9 +83,8 @@ View Roadmap
 <a href="https://www.linkedin.com/in/parneet-tyagi-a26302431/">linkedin.com/in/parneet-tyagi-a26302431</a></p>
 <p>Email : <a href="mailto:parneettyagi@gmail.com">parneettyagi@gmail.com</a></p>
 <footer>
-Built with HTML &amp; CSS • Hosted on GitHub Pages •
+Built with HTML • Hosted on GitHub Pages •
 Updated November 2026
 </footer>
 </body>
 </html>
-  
