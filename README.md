@@ -10,10 +10,11 @@
 | Tools | Git, GitHub, VS Code, Linux Terminal, Postman |
 | Concepts | File Systems, Process Management, REST APIs, Markdown |
 ## Featured Projects
-- [CSE103 Lab — LAB 3](https://github.com/Parneet-tyagi/cse103-lab-LAB3)
+- [CSE103 Lab — LAB 3](https://github.com/ParneetTyagi/cse103-lab-LAB3)
 Git workflows, API interaction, and Markdown documentation
 ## Currently Working On
 - Lab coursework and building daily problem-solving habits
 ## Connect With Me
 - LinkedIn : [Parneet Tyagi](https://www.linkedin.com/in/parneet-tyagi)
 - Email : parneettyagi@gmail.com
+  
